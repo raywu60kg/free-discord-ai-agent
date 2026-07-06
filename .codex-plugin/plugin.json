@@ -1,0 +1,43 @@
+{
+  "name": "free-discord-ai-agent",
+  "version": "0.1.0",
+  "description": "Build free, powerful, self-hosted Discord AI chatbots on Cloudflare Workers.",
+  "author": {
+    "name": "RayWu"
+  },
+  "homepage": "https://github.com/raywu/free-discord-ai-agent",
+  "repository": "https://github.com/raywu/free-discord-ai-agent",
+  "license": "MIT",
+  "keywords": [
+    "discord",
+    "cloudflare",
+    "workers",
+    "durable-objects",
+    "chatbot",
+    "ai-agent",
+    "skills"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Free Discord AI Agent",
+    "shortDescription": "Build a free self-hosted Discord AI chatbot on Cloudflare Workers.",
+    "longDescription": "Use this plugin to generate or adapt a TypeScript Cloudflare Workers Discord AI agent with a Durable Object Gateway owner, Cloudflare Workers AI defaults, Discord app setup guidance, modular tools, memories, scheduled tasks, and safe deployment docs.",
+    "developerName": "RayWu",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Interactive",
+      "Read",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "Build me a free Discord AI chatbot on Cloudflare Workers.",
+      "Create a Discord AI agent with Durable Objects.",
+      "Add AI tools to my Cloudflare Discord bot."
+    ],
+    "websiteURL": "https://github.com/raywu/free-discord-ai-agent",
+    "privacyPolicyURL": "https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement",
+    "termsOfServiceURL": "https://docs.github.com/en/site-policy/github-terms/github-terms-of-service",
+    "brandColor": "#5865F2",
+    "screenshots": []
+  }
+}

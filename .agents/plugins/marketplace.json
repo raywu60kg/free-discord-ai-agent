@@ -1,0 +1,20 @@
+{
+  "name": "free-discord-ai-agent-dev",
+  "interface": {
+    "displayName": "Free Discord AI Agent Dev"
+  },
+  "plugins": [
+    {
+      "name": "free-discord-ai-agent",
+      "source": {
+        "source": "url",
+        "url": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}

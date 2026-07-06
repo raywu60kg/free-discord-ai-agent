@@ -1,0 +1,44 @@
+{
+  "skill_name": "free-discord-ai-agent",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Create a new TypeScript Cloudflare Workers project for a free Discord AI chatbot. It should reply when mentioned in Discord and use Cloudflare Workers AI by default.",
+      "expected_output": "A runnable project with a Durable Object Gateway owner, mention detection, Workers AI reply flow, wrangler config, README, typecheck/test scripts, and no public debug endpoint.",
+      "files": [],
+      "assertions": [
+        "Includes a Cloudflare Durable Object that owns the Discord Gateway WebSocket.",
+        "Includes Discord mention detection that ignores bot and self messages.",
+        "Uses allowed_mentions with an empty parse array for Discord replies.",
+        "Documents DC_BOT_TOKEN and DC_APPLICATION_ID as Cloudflare secrets.",
+        "Does not generate a public debug route by default."
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Add useful agent tools to the free Discord chatbot template: web search, URL summaries, image generation, memory, scheduled tasks, and optional sandboxed code execution.",
+      "expected_output": "A modular tool system with definitions, argument extraction, executors, formatters, a bounded tool-call loop, and no trading or finance sample tools.",
+      "files": [],
+      "assertions": [
+        "Separates tool definitions, execution, and formatting.",
+        "Includes web search, URL summary, image generation, memory, scheduled tasks, and optional code execution guidance.",
+        "Keeps tool outputs compact and safe to feed back into the model.",
+        "Requires confirmation for scheduled task creation or deletion.",
+        "Does not include trading, finance, portfolio, order, quote, or leaderboard demo tools."
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "I already have a Cloudflare Worker. Adapt it into a Discord AI agent without replacing my existing project style.",
+      "expected_output": "A conservative integration plan or patch that preserves existing style, adds the Gateway Durable Object, AI reply layer, safe Discord REST helpers, and modular tools without hardcoded secrets or public debug routes.",
+      "files": [],
+      "assertions": [
+        "Preserves the existing project's config and code style where possible.",
+        "Adds only one default Gateway owner for a single bot token.",
+        "Does not hardcode Discord or AI secrets.",
+        "Avoids adding public debug routes unless explicitly requested and protected.",
+        "Keeps tool registry additions focused and modular."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "free-discord-ai-agent",
+  "description": "Build free, powerful, self-hosted Discord AI chatbots on Cloudflare Workers.",
+  "version": "0.1.0",
+  "author": {
+    "name": "RayWu"
+  },
+  "homepage": "https://github.com/raywu/free-discord-ai-agent",
+  "repository": "https://github.com/raywu/free-discord-ai-agent",
+  "license": "MIT",
+  "keywords": [
+    "skills",
+    "discord",
+    "cloudflare",
+    "workers",
+    "durable-objects",
+    "chatbot",
+    "ai-agent"
+  ]
+}
