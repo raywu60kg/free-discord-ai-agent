@@ -33,35 +33,51 @@ skills/
         └── evals.json
 ```
 
-## Install With Codex
+## Install With Codex CLI
 
 This repo is structured like `obra/superpowers`: the repo root is the plugin package, and `.agents/plugins/marketplace.json` exposes it as a marketplace source.
 
-From Codex CLI, add this repo as a marketplace source after publishing it to GitHub:
+Register the GitHub-backed marketplace:
 
 ```sh
-codex plugin marketplace add <github-owner>/free-discord-ai-agent
+codex plugin marketplace add raywu60kg/free-discord-ai-agent
 ```
 
-For local development before publishing, add the local repo root:
+Then open the plugin picker:
+
+```sh
+/plugins
+```
+
+Choose the `Free Discord AI Agent Dev` marketplace and install `free-discord-ai-agent`.
+
+For local development from this checkout, register the local repo root instead:
 
 ```sh
 codex plugin marketplace add /Users/k/projects/free-discord-ai-agent
 ```
 
-Then open Codex, run `/plugins`, choose the Free Discord AI Agent marketplace, and install `free-discord-ai-agent`.
-
 ## Install With Claude Code
 
-Claude Code can use the `.claude-plugin/plugin.json` manifest. After publishing this repo, add it through Claude Code's plugin marketplace flow for GitHub-backed plugins, then install `free-discord-ai-agent`.
+Claude Code can use the `.claude-plugin/plugin.json` manifest from the same repo.
 
-For local experimentation, copy the skill folder into your Claude skills directory:
+Register the marketplace:
 
 ```sh
-mkdir -p ~/.claude/skills && rsync -a --delete ./skills/free-discord-ai-agent/ ~/.claude/skills/free-discord-ai-agent/
+/plugin marketplace add raywu60kg/free-discord-ai-agent
 ```
 
-Restart Claude Code after local skill installation.
+Install the plugin:
+
+```sh
+/plugin install free-discord-ai-agent@free-discord-ai-agent-dev
+```
+
+For local experimentation before publishing, register this checkout instead:
+
+```sh
+/plugin marketplace add /Users/k/projects/free-discord-ai-agent
+```
 
 ## Local Skill Fallback
 
