@@ -1,5 +1,7 @@
 # Free Discord AI Agent
 
+![Free Discord AI Agent banner](assets/readme-banner.png)
+
 A Codex/Claude-style plugin and skill for building free, powerful, self-hosted Discord AI chatbots on Cloudflare Workers.
 
 The skill is intentionally based on a practical Discord Gateway + Durable Object architecture:
@@ -19,8 +21,17 @@ The skill is intentionally based on a practical Discord Gateway + Durable Object
 .agents/
 └── plugins/
     └── marketplace.json
+assets/
+├── app-icon.png
+├── free-discord-ai-agent-small.svg
+└── readme-banner.png
 skills/
 └── free-discord-ai-agent/
+    ├── agents/
+    │   └── openai.yaml
+    ├── assets/
+    │   ├── app-icon.png
+    │   └── free-discord-ai-agent-small.svg
     ├── SKILL.md
     ├── references/
     │   ├── architecture.md

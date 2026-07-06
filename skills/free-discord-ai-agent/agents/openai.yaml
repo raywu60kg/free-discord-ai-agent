@@ -1,0 +1,9 @@
+interface:
+  display_name: "Free Discord AI Agent"
+  short_description: "Build free self-hosted Discord AI bots on Cloudflare Workers"
+  default_prompt: "Build me a free Discord AI chatbot on Cloudflare Workers."
+  icon_small: "./assets/free-discord-ai-agent-small.svg"
+  icon_large: "./assets/app-icon.png"
+  brand_color: "#5865F2"
+policy:
+  allow_implicit_invocation: true
