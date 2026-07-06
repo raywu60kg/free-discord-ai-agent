@@ -11,42 +11,7 @@ The skill is intentionally based on a practical Discord Gateway + Durable Object
 - Cloudflare Workers AI is the default reply engine.
 - Tooling is modular: web search, URL context summaries, image generation, memories, scheduled tasks, and optional code execution can be added without tangling the gateway loop.
 
-## Layout
-
-```text
-.codex-plugin/
-└── plugin.json
-.claude-plugin/
-└── plugin.json
-.agents/
-└── plugins/
-    └── marketplace.json
-assets/
-├── app-icon.png
-├── free-discord-ai-agent-small.svg
-└── readme-banner.png
-skills/
-└── free-discord-ai-agent/
-    ├── agents/
-    │   └── openai.yaml
-    ├── assets/
-    │   ├── app-icon.png
-    │   └── free-discord-ai-agent-small.svg
-    ├── SKILL.md
-    ├── references/
-    │   ├── architecture.md
-    │   ├── template-spec.md
-    │   ├── discord-app-setup.md
-    │   ├── discord-gateway.md
-    │   ├── cloudflare-workers.md
-    │   └── tools-and-extensions.md
-    └── evals/
-        └── evals.json
-```
-
 ## Install With Codex CLI
-
-This repo is structured like `obra/superpowers`: the repo root is the plugin package, and `.agents/plugins/marketplace.json` exposes it as a marketplace source.
 
 Register the GitHub-backed marketplace:
 
@@ -65,7 +30,7 @@ Choose the `Free Discord AI Agent Dev` marketplace and install `free-discord-ai-
 For local development from this checkout, register the local repo root instead:
 
 ```sh
-codex plugin marketplace add /Users/k/projects/free-discord-ai-agent
+codex plugin marketplace add <path-to-this-repo>
 ```
 
 ## Install With Claude Code
@@ -87,7 +52,7 @@ Install the plugin:
 For local experimentation before publishing, register this checkout instead:
 
 ```sh
-/plugin marketplace add /Users/k/projects/free-discord-ai-agent
+/plugin marketplace add <path-to-this-repo>
 ```
 
 ## Local Skill Fallback
